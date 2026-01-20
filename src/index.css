@@ -1,0 +1,74 @@
+:root {
+  /* Colors */
+  --bg-color: #FDFBF7;
+  --text-main: #000000;
+  --border-color: #000000;
+  --shadow-color: #000000;
+
+  /* Accents */
+  --accent-blue: #4D4DFF;
+  --accent-lime: #CCFF00;
+  --accent-neon: #00FF00;
+
+  /* Typography */
+  --font-main: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing & Sizes */
+  --border-width: 3px;
+  --shadow-offset: 6px;
+  --radius-card: 0px;
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: var(--font-main);
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Utilities */
+.neo-border {
+  border: var(--border-width) solid var(--border-color);
+}
+
+.neo-shadow {
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px 0px var(--shadow-color);
+}
+
+.neo-shadow-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: calc(var(--shadow-offset) + 2px) calc(var(--shadow-offset) + 2px) 0px 0px var(--shadow-color);
+  transition: all 0.2s ease;
+}
+
+.neo-shadow-active:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--shadow-color);
+}
